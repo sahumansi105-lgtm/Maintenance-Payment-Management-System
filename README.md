@@ -1,16 +1,114 @@
-# React + Vite
+# 🏢 Maintenance Payment Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive web application built using **React.js** for managing residential society maintenance payments. The system provides an easy and user-friendly interface for residents to register, log in, view information, and make maintenance payments.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🏠 Home Page
+- ℹ️ About Page
+- 💳 Maintenance Payment
+- 🔐 User Login
+- 📝 User Registration
+- 📞 Contact Page
+- ❓ FAQ Page
+- 🦶 Responsive Footer
+- 📱 Responsive Design
+- 🎨 Modern User Interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- React Router DOM
+
+---
+
+## 📂 Project Structure
+
+
+src/
+│
+├── assets/
+├── Component/
+│   ├── NavigationBar.jsx
+│   ├── Footer.jsx
+│   └── LoginPage.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── Contact.jsx
+│   ├── FAQ.jsx
+│   ├── Payment.jsx
+│   ├── Register.jsx
+│   └── Card.jsx
+│
+├── App.jsx
+└── main.jsx
+
+
+---
+
+## 📸 Pages Included
+
+- Home
+- About
+- Payment
+- Contact
+- Login
+- Register
+- FAQ
+
+---
+
+## ▶️ Installation
+
+Clone the repository:
+git clone https://github.com/sahumansi105-lgtm/Maintenance-Payment-Management-System.git
+
+
+Navigate to the project folder:
+
+cd Maintenance-Payment-Management-System
+
+
+Install dependencies:
+
+
+npm install
+
+
+Run the project:
+
+
+npm run dev
+
+
+---
+
+## 🌟 Future Enhancements
+
+- User Dashboard
+- Admin Dashboard
+- Payment History
+- Digital Receipt Generation
+- Complaint Management
+- Notice Board
+- Profile Management
+- Backend Integration with Spring Boot
+- MySQL Database
+- Online Payment Gateway Integration
+
+---
+
+## 👩‍💻 Author
+
+**Mansi Sahu**
+
+- GitHub: https://github.com/sahumansi105-lgtm
